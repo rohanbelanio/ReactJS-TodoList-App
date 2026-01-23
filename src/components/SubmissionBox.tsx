@@ -33,6 +33,7 @@ const SubmissionBox = ({ taskList, toggleUpdate }: SubmissionBoxProps) => {
             }
             taskList.push({
               task: currentTask,
+              // NOTE: Date.now() is a very primitive fix, ensure that in a real application you use a much more complex key value for each list item
               key: Date.now(),
               completed: false,
             });

@@ -1,4 +1,4 @@
-A very simple to-do list app made entirely in ReactJ. The project is a recreation from this Reddit thread -> (https://www.reddit.com/r/reactjs/comments/buwonz/i_fucking_did_it/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button) by u/OutsourcedToRobots.
+A very simple to-do list app made entirely in ReactJS. The project is a recreation from this Reddit thread -> (https://www.reddit.com/r/reactjs/comments/buwonz/i_fucking_did_it/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button) by u/OutsourcedToRobots.
 
 The app has basic functionality such as:
 - Ability to add tasks

@@ -1,0 +1,41 @@
+button {
+    background-color: red;
+    color: white;
+    margin-left: 15px;
+    height: 30px;
+}
+
+button:hover {
+    background-color: rgb(184, 0, 0);
+}
+
+li {
+    font-size: 20px;
+    margin-left: 20px;
+    margin-bottom: 7px;
+    color: rgb(82, 82, 82);
+    white-space: "nowrap";
+}
+
+span {
+    display: flex;
+    align-content: center;
+    align-items: center;
+}
+
+li:hover {
+    cursor: pointer;
+    color: rgb(109, 109, 109);
+}
+
+.tasks-header {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.tasks-tip {
+    margin-top: 5px;
+    margin-left: 5px;
+    color: grey;
+    font-weight: 500;
+}
